@@ -1,34 +1,56 @@
+ <div align="center">
 
-<div align="center">
-  <img
-    src="./profile-readme.png"
-    width="100%"
-    alt="Rishi Maheshwari — charcoal and rose developer profile featuring introduction, skills, projects, GitHub activity and achievements"
-  />
+<a href="https://github.com/RishiMaheshwari-25">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=28&duration=3000&pause=900&color=F48FB1&center=true&vCenter=true&width=850&lines=HEY%2C+I'M+RISHI+MAHESHWARI;FULL-STACK+DEVELOPER;MERN+STACK+%7C+GENERATIVE+AI;BUILDING+INTELLIGENT+WEB+EXPERIENCES" alt="Typing SVG" />
+</a>
+
+**FULL-STACK DEVELOPER · MERN STACK · GENERATIVE AI**
+
+*Building intelligent applications, scalable backends and developer tools.*
+
+<img src="https://img.shields.io/badge/BASED_IN-DELHI%2C_INDIA-18181B?style=for-the-badge&labelColor=18181B&color=F48FB1" />
+<img src="https://komarev.com/ghpvc/?username=RishiMaheshwari-25&style=for-the-badge&color=F48FB1&label=PROFILE+VIEWS" />
+
 </div>
 
-<details>
-  <summary><strong>Accessible profile details & project links</strong></summary>
+---
 
-  ### About
+### ◈ ABOUT ME
 
-  Full-Stack Developer focused on MERN applications, backend engineering, Generative AI, LLM-powered workflows, and Kubernetes-based sandbox environments.
+```js
+const rishi = {
+  role: "Full-Stack Developer",
+  education: "B.Tech IIoT @ GGSIPU",
+  graduation: 2028,
+  cgpa: 8.31,
+  focus: ["MERN Stack", "Generative AI", "DevOps"],
+  exploring: ["LLMs", "RAG", "LangChain", "Kubernetes"],
+  currentlyBuilding: "Lumora",
+  mindset: "Build. Break. Learn. Repeat."
+};
+```
 
-  - **Education:** B.Tech in Internet of Things and Industrial Internet of Things (IIoT), GGSIPU, Delhi
-  - **Graduation:** 2028
-  - **CGPA:** 8.31
-  - **Achievement:** Smart India Hackathon 2026 — Cleared Round 2
+I enjoy building complete products — from polished frontend experiences to scalable backend systems. Currently exploring Generative AI, LLM-powered workflows and Kubernetes-based sandbox infrastructure.
 
-  ### Featured projects
+### ◈ TECH STACK
 
-  - [LUMORA](https://github.com/RishiMaheshwari-25/LUMORA) — AI-assisted prompt-to-website sandbox platform.
-  - [VENDRA](https://github.com/RishiMaheshwari-25/VENDRA) — Multi-vendor MERN e-commerce platform.
-  - [NEXORA](https://github.com/RishiMaheshwari-25/NEXORA) — AI-powered conversational search and RAG project.
-  - [All repositories](https://github.com/RishiMaheshwari-25?tab=repositories)
+**LANGUAGES & FRONTEND**
 
-  ### Connect
+![JavaScript](https://img.shields.io/badge/JavaScript-18181B?style=flat-square&logo=javascript&logoColor=F7DF1E)
+![React](https://img.shields.io/badge/React-18181B?style=flat-square&logo=react&logoColor=61DAFB)
+![HTML5](https://img.shields.io/badge/HTML5-18181B?style=flat-square&logo=html5&logoColor=E34F26)
+![CSS3](https://img.shields.io/badge/CSS3-18181B?style=flat-square&logo=css3&logoColor=1572B6)
+![Tailwind](https://img.shields.io/badge/Tailwind-18181B?style=flat-square&logo=tailwindcss&logoColor=38B2AC)
 
-  - [GitHub](https://github.com/RishiMaheshwari-25)
-  - [LinkedIn](https://www.linkedin.com/in/rishi-maheshwari-295313322/)
+**BACKEND & DATABASE**
 
-</details>
+![Node.js](https://img.shields.io/badge/Node.js-18181B?style=flat-square&logo=nodedotjs&logoColor=6DA55F)
+![Express](https://img.shields.io/badge/Express-18181B?style=flat-square&logo=express&logoColor=FFFFFF)
+![MongoDB](https://img.shields.io/badge/MongoDB-18181B?style=flat-square&logo=mongodb&logoColor=47A248)
+![Redis](https://img.shields.io/badge/Redis-18181B?style=flat-square&logo=redis&logoColor=DC382D)
+
+**GENERATIVE AI**
+
+![LangChain](https://img.shields.io/badge/LangChain-18181B?style=flat-square&logo=chainlink&logoColor=F48FB1)
+![OpenAI](https://img.shields.io/badge/LLMs-18181B?style=flat-square&logo=openai&logoColor=FFFFFF)
+![Pinecone](https://img.shields.io/badge/Pinecone-18181B?style=flat-square&logo=pinecone&logoColor
