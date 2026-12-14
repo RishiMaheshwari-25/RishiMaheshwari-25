@@ -1,7 +1,7 @@
 
 <div align="center">
   <img
-    src="./profile-readme%20(1).png"
+    src="./profile-readme.png"
     width="100%"
     alt="Rishi Maheshwari — charcoal and rose developer profile featuring introduction, skills, projects, GitHub activity and achievements"
   />
