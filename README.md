@@ -1,80 +1,175 @@
- <div align="center">
+<!-- PROFILE HEADER -->
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=28&duration=3000&pause=900&color=F48FB1&center=true&vCenter=true&width=850&lines=HEY%2C+I'M+RISHI+MAHESHWARI;FULL-STACK+DEVELOPER;MERN+STACK+%7C+GENERATIVE+AI;BUILDING+INTELLIGENT+WEB+EXPERIENCES" alt="Typing SVG" />
+<div align="center">
 
-**FULL-STACK DEVELOPER · MERN STACK · GENERATIVE AI**
+👋 HEY, I'M RISHI MAHESHWARI
 
-*Building intelligent applications, scalable backends and developer tools.*
+💻 FULL-STACK DEVELOPER | MERN STACK | GENERATIVE AI
 
-<img src="https://img.shields.io/badge/DELHI%2C_INDIA-18181B?style=for-the-badge&labelColor=18181B&color=F48FB1" />
-<img src="https://komarev.com/ghpvc/?username=RishiMaheshwari-25&style=for-the-badge&color=F48FB1&label=PROFILE+VIEWS" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=600&lines=Full+Stack+Web+Developer;MERN+Stack+Enthusiast;Exploring+Generative+AI+%26+LLMs;Building+Real+World+Applications;Always+Learning+New+Technologies" />
+
+<br/>
+
+<img src="https://komarev.com/ghpvc/?username=RishiMaheshwari-25&label=PROFILE+VIEWS&color=blueviolet&style=for-the-badge" />
+
+<br/><br/>
+
+<a href="https://github.com/RishiMaheshwari-25">
+<img src="https://img.shields.io/github/followers/RishiMaheshwari-25?label=Followers&style=for-the-badge&color=blue" />
+</a>
 
 </div>
 
----
+🧑‍💻 ABOUT ME
 
-### ◈ ABOUT ME
+Name: Rishi Maheshwari
+Role: Full-Stack Developer
+Education: B.Tech in IIoT
+University: GGSIPU, Delhi
+Graduation: 2028
 
-```js
-const rishi = {
-  role: "Full-Stack Developer",
-  education: "B.Tech IIoT @ GGSIPU",
-  graduation: 2028,
-  cgpa: 8.31,
-  focus: ["MERN Stack", "Generative AI", "DevOps"],
-  exploring: ["LLMs", "RAG", "LangChain", "Kubernetes"],
-  currentlyBuilding: "Lumora",
-  mindset: "Build. Break. Learn. Repeat."
-};
-```
+Interests:
+  - Full-Stack Development
+  - Backend Engineering
+  - Generative AI
+  - Large Language Models
+  - Retrieval-Augmented Generation
+  - Data Structures & Algorithms
 
-I enjoy building complete products — from polished frontend experiences to scalable backend systems. Currently exploring Generative AI, LLM-powered workflows and Kubernetes-based sandbox infrastructure.
+Currently Learning:
+  - Advanced Backend Development
+  - LangChain & LangGraph
+  - AI Agents and RAG Systems
+  - Problem Solving with C++
 
-### ◈ TECH STACK
+I'm a developer passionate about designing and building modern web applications and AI-powered solutions. I enjoy working across the frontend and backend, understanding system architecture, and transforming ideas into functional products.
 
-**LANGUAGES & FRONTEND**
+I believe in continuous learning, writing maintainable code, and building applications that solve real-world problems.
 
-<img src="https://skillicons.dev/icons?i=js,react,html,css,tailwind&theme=dark" />
+💪 TECHNICAL SKILLS
 
-**BACKEND & DATABASE**
+🌐 Programming Languages
 
-<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,redis&theme=dark" />
+<p>
+<img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white"/>
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
+</p>
 
-**GENERATIVE AI**
+🎨 Frontend Development
 
-<img src="https://skillicons.dev/icons?i=python&theme=dark" />
+<p>
+<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
+<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
+<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
+<img src="https://img.shields.io/badge/Redux_Toolkit-764ABC?style=for-the-badge&logo=redux&logoColor=white"/>
+<img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwindcss&logoColor=white"/>
+<img src="https://img.shields.io/badge/SASS-CC6699?style=for-the-badge&logo=sass&logoColor=white" />
+</p>
 
-`LangChain` `LLMs` `RAG` `Pinecone` `Vector Search`
+⚙️ Backend Development
 
-**DEVOPS & TOOLS**
+<p>
+<img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white"/>
+<img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white"/>
+<img src="https://img.shields.io/badge/REST_APIs-02569B?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white"/>
+<img src="https://img.shields.io/badge/Socket.IO-010101?style=for-the-badge&logo=socket.io&logoColor=white"/>
+</p>
 
-<img src="https://skillicons.dev/icons?i=docker,kubernetes,git,github,vscode,postman&theme=dark" />
+🗄️ Databases & Storage
 
-### ◈ FEATURED PROJECTS
+<p>
+<img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white"/>
+<img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white"/>
+<img src="https://img.shields.io/badge/Mongoose-880000?style=for-the-badge&logo=mongoose&logoColor=white"/>
+<img src="https://img.shields.io/badge/Pinecone-000000?style=for-the-badge"/>
+</p>
 
-<table>
-<tr>
-<td width="50%" valign="top">
+🤖 Generative AI & AI Engineering
 
-**01 / LUMORA**
+<p>
+<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white"/>
+<img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Groq-F55036?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/RAG-6A5ACD?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/LLMs-412991?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Tavily-2563EB?style=for-the-badge"/>
+</p>
 
-An AI-assisted prompt-to-website platform with isolated sandbox environments and Kubernetes-powered infrastructure.
+🔧 Developer Tools & Platforms
 
-`React` `Node.js` `LangChain` `Kubernetes`
+<p>
+<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white"/>
+<img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white"/>
+<img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white"/>
+<img src="https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=black"/>
+<img src="https://img.shields.io/badge/ImageKit-663399?style=for-the-badge"/>
+</p>
 
-<a href="https://github.com/RishiMaheshwari-25/LUMORA">↗ EXPLORE PROJECT</a>
+📊 GITHUB STATISTICS
 
-</td>
-<td width="50%" valign="top">
+<div align="center">
 
-**02 / VENDRA**
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=RishiMaheshwari-25&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=percentile" />
 
-A multi-vendor e-commerce platform featuring buyer and seller dashboards, product variants, authentication and shopping workflows.
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=RishiMaheshwari-25&layout=compact&theme=tokyonight&hide_border=true" />
 
-`MongoDB` `Express` `React` `Node.js`
+<br/><br/>
 
-<a href="https://github.com/RishiMaheshwari-25/VENDRA">↗ EXPLORE PROJECT</a>
+<img width="65%" src="https://streak-stats.demolab.com?user=RishiMaheshwari-25&theme=tokyonight&hide_border=true&border_radius=10" />
 
-</td>
-</tr>
-<tr
+</div>
+
+🏆 ACHIEVEMENTS & EDUCATION
+
+🎓 Education
+
+Bachelor of Technology (B.Tech)
+
+Branch: Internet of Things and Industrial Internet of Things (IIoT)
+
+University: Guru Gobind Singh Indraprastha University (GGSIPU), Delhi
+
+Graduation Year: 2028
+
+Current CGPA: 8.31
+
+🥇 Achievements
+
+Smart India Hackathon (SIH) 2026 — Successfully Cleared Round 2.
+
+🎯 CURRENT FOCUS
+
+Strengthening Full-Stack Development skills.
+
+Exploring scalable backend architectures and system design.
+
+Learning Generative AI, LLMs, RAG and AI Agent workflows.
+
+Improving Data Structures & Algorithms using C++.
+
+Building practical applications with modern technologies.
+
+🤝 CONNECT WITH ME
+
+<div align="center">
+
+<a href="https://github.com/RishiMaheshwari-25">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<a href="https://www.linkedin.com/in/rishi-maheshwari-295313322/">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+<br/><br/>
+
+💬 OPEN TO LEARNING, COLLABORATION & OPPORTUNITIES
+
+⭐ Thanks for visiting my profile!
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer"/>
+
+</div>
