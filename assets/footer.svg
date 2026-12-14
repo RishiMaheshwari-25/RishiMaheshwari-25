@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="130" viewBox="0 0 1100 130" role="img" aria-label="Smart India Hackathon 2026, cleared round 2. Open to learning, collaboration and opportunities.">
+<style>
+.s{font-family:'Segoe UI', -apple-system, 'DejaVu Sans', Helvetica, Arial, sans-serif} .m{font-family:'JetBrains Mono', 'SFMono-Regular', Consolas, 'DejaVu Sans Mono', Menlo, monospace} .b{font-weight:700}
+.up{animation:up .8s cubic-bezier(.2,.7,.2,1) both}
+@keyframes up{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:translateY(0)}}
+.tw{animation:tw 3s ease-in-out infinite}
+@keyframes tw{0%,100%{opacity:.2}50%{opacity:1}}
+.run{stroke-dasharray:12 88;animation:run 7s linear infinite}
+@keyframes run{to{stroke-dashoffset:-100}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<clipPath id="c"><rect width="1100" height="130" rx="18"/></clipPath><g clip-path="url(#c)"><rect width="1100" height="130" fill="#121015"/><path d="M0 92 q137.5 -34 275 0 q137.5 34 275 0 q137.5 -34 275 0 q137.5 34 275 0 q137.5 -34 275 0 q137.5 34 275 0 q137.5 -34 275 0 q137.5 34 275 0 V130 H0Z" fill="#3a1a2d" opacity="1"><animateTransform attributeName="transform" type="translate" from="0 0" to="-550 0" dur="11s" repeatCount="indefinite"/></path><path d="M0 102 q137.5 -28 275 0 q137.5 28 275 0 q137.5 -28 275 0 q137.5 28 275 0 q137.5 -28 275 0 q137.5 28 275 0 q137.5 -28 275 0 q137.5 28 275 0 V130 H0Z" fill="#6b2f4e" opacity="0.7"><animateTransform attributeName="transform" type="translate" from="0 0" to="-550 0" dur="8s" repeatCount="indefinite"/></path><path d="M0 114 q137.5 -22 275 0 q137.5 22 275 0 q137.5 -22 275 0 q137.5 22 275 0 q137.5 -22 275 0 q137.5 22 275 0 q137.5 -22 275 0 q137.5 22 275 0 V130 H0Z" fill="#e08aaa" opacity="0.45"><animateTransform attributeName="transform" type="translate" from="0 0" to="-550 0" dur="6s" repeatCount="indefinite"/></path><g class="up" style="animation-delay:0.20s"><text x="550" y="40" font-size="15" fill="#f49ac1" class="s b" text-anchor="middle" letter-spacing="1" xml:space="preserve">SMART INDIA HACKATHON 2026  ·  CLEARED ROUND 2</text></g><g class="up" style="animation-delay:0.40s"><text x="550" y="68" font-size="14" fill="#a99ca6" class="s" text-anchor="middle">Open to learning, collaboration and opportunities. Thanks for visiting ✦</text></g></g>
+</svg>

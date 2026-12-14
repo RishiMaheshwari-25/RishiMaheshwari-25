@@ -1,175 +1,42 @@
-<!-- PROFILE HEADER -->
-
 <div align="center">
 
-👋 HEY, I'M RISHI MAHESHWARI
-
-💻 FULL-STACK DEVELOPER | MERN STACK | GENERATIVE AI
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=600&lines=Full+Stack+Web+Developer;MERN+Stack+Enthusiast;Exploring+Generative+AI+%26+LLMs;Building+Real+World+Applications;Always+Learning+New+Technologies" />
-
-<br/>
-
-<img src="https://komarev.com/ghpvc/?username=RishiMaheshwari-25&label=PROFILE+VIEWS&color=blueviolet&style=for-the-badge" />
-
-<br/><br/>
-
-<a href="https://github.com/RishiMaheshwari-25">
-<img src="https://img.shields.io/github/followers/RishiMaheshwari-25?label=Followers&style=for-the-badge&color=blue" />
-</a>
-
-</div>
-
-🧑‍💻 ABOUT ME
-
-Name: Rishi Maheshwari
-Role: Full-Stack Developer
-Education: B.Tech in IIoT
-University: GGSIPU, Delhi
-Graduation: 2028
-
-Interests:
-  - Full-Stack Development
-  - Backend Engineering
-  - Generative AI
-  - Large Language Models
-  - Retrieval-Augmented Generation
-  - Data Structures & Algorithms
-
-Currently Learning:
-  - Advanced Backend Development
-  - LangChain & LangGraph
-  - AI Agents and RAG Systems
-  - Problem Solving with C++
-
-I'm a developer passionate about designing and building modern web applications and AI-powered solutions. I enjoy working across the frontend and backend, understanding system architecture, and transforming ideas into functional products.
-
-I believe in continuous learning, writing maintainable code, and building applications that solve real-world problems.
-
-💪 TECHNICAL SKILLS
-
-🌐 Programming Languages
+<img width="100%" src="./assets/hero.svg" alt="Rishi Maheshwari, Full-Stack Developer. MERN Stack and Generative AI. Building products, not just projects." />
 
 <p>
-<img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white"/>
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
+  <a href="https://github.com/RishiMaheshwari-25"><img height="38" src="./assets/btn-github.svg" alt="GitHub" /></a>&nbsp;
+  <a href="https://www.linkedin.com/in/rishi-maheshwari-295313322/"><img height="38" src="./assets/btn-linkedin.svg" alt="LinkedIn" /></a>&nbsp;
+  <img height="38" src="https://komarev.com/ghpvc/?username=RishiMaheshwari-25&label=PROFILE+VIEWS&color=e08aaa&style=for-the-badge" alt="Profile views" />
 </p>
 
-🎨 Frontend Development
+<img width="100%" src="./assets/h-about.svg" alt="01 — A little about me" />
+<img width="100%" src="./assets/about.svg" alt="Hey, I'm Rishi. Full-stack developer exploring web engineering and applied AI. B.Tech IIoT, GGSIPU Delhi, 2028, CGPA 8.31. Currently building Lumora." />
+
+<img width="100%" src="./assets/h-stack.svg" alt="02 — What I'm working with" />
+<img width="100%" src="./assets/stack.svg" alt="C++, JavaScript, HTML, CSS, React, Redux Toolkit, Tailwind, Sass, Node.js, Express, REST, JWT, Socket.IO, MongoDB, Mongoose, Redis, LangChain, LangGraph, RAG, LLMs, Groq, Tavily, Pinecone, Git, GitHub, Postman, VS Code, Docker, Kubernetes, Vercel, Render, ImageKit" />
+
+<img width="100%" src="./assets/h-builds.svg" alt="03 — Selected builds" />
 
 <p>
-<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
-<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
-<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
-<img src="https://img.shields.io/badge/Redux_Toolkit-764ABC?style=for-the-badge&logo=redux&logoColor=white"/>
-<img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwindcss&logoColor=white"/>
-<img src="https://img.shields.io/badge/SASS-CC6699?style=for-the-badge&logo=sass&logoColor=white" />
+  <a href="https://github.com/RishiMaheshwari-25/LUMORA"><img width="49%" src="./assets/lumora.svg" alt="LUMORA: prompt-to-website sandbox platform" /></a>
+  <a href="https://github.com/RishiMaheshwari-25/VENDRA"><img width="49%" src="./assets/vendra.svg" alt="VENDRA: multi-vendor MERN commerce" /></a>
+  <a href="https://github.com/RishiMaheshwari-25/NEXORA"><img width="49%" src="./assets/nexora.svg" alt="NEXORA: AI-powered conversational search" /></a>
+  <a href="https://github.com/RishiMaheshwari-25?tab=repositories"><img width="49%" src="./assets/more.svg" alt="More experiments: browse all repositories" /></a>
 </p>
-
-⚙️ Backend Development
 
 <p>
-<img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white"/>
-<img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white"/>
-<img src="https://img.shields.io/badge/REST_APIs-02569B?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white"/>
-<img src="https://img.shields.io/badge/Socket.IO-010101?style=for-the-badge&logo=socket.io&logoColor=white"/>
+  <a href="https://vendra-woad.vercel.app"><img height="38" src="./assets/btn-vendra.svg" alt="VENDRA live demo" /></a>&nbsp;
+  <a href="https://nexora-henna-xi.vercel.app"><img height="38" src="./assets/btn-nexora.svg" alt="NEXORA live demo" /></a>
 </p>
 
-🗄️ Databases & Storage
+<img width="100%" src="./assets/h-activity.svg" alt="04 — GitHub activity" />
 
 <p>
-<img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white"/>
-<img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white"/>
-<img src="https://img.shields.io/badge/Mongoose-880000?style=for-the-badge&logo=mongoose&logoColor=white"/>
-<img src="https://img.shields.io/badge/Pinecone-000000?style=for-the-badge"/>
+  <img width="54%" src="https://github-readme-stats.vercel.app/api?username=RishiMaheshwari-25&show_icons=true&rank_icon=github&bg_color=1a161c&title_color=f49ac1&text_color=e6e1e5&icon_color=e08aaa&border_color=4a2f3e&border_radius=14" alt="GitHub statistics" />
+  <img width="42%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=RishiMaheshwari-25&layout=compact&langs_count=6&bg_color=1a161c&title_color=f49ac1&text_color=e6e1e5&border_color=4a2f3e&border_radius=14" alt="Most used languages" />
 </p>
 
-🤖 Generative AI & AI Engineering
+<img width="75%" src="https://streak-stats.demolab.com?user=RishiMaheshwari-25&background=1a161c&border=4a2f3e&stroke=4a2f3e&ring=f49ac1&fire=e08aaa&currStreakNum=f9dce8&sideNums=f9dce8&currStreakLabel=f49ac1&sideLabels=f49ac1&dates=a99ca6&border_radius=14" alt="Contribution streak" />
 
-<p>
-<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white"/>
-<img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Groq-F55036?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/RAG-6A5ACD?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/LLMs-412991?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Tavily-2563EB?style=for-the-badge"/>
-</p>
-
-🔧 Developer Tools & Platforms
-
-<p>
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-<img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white"/>
-<img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white"/>
-<img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white"/>
-<img src="https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=black"/>
-<img src="https://img.shields.io/badge/ImageKit-663399?style=for-the-badge"/>
-</p>
-
-📊 GITHUB STATISTICS
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=RishiMaheshwari-25&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=percentile" />
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=RishiMaheshwari-25&layout=compact&theme=tokyonight&hide_border=true" />
-
-<br/><br/>
-
-<img width="65%" src="https://streak-stats.demolab.com?user=RishiMaheshwari-25&theme=tokyonight&hide_border=true&border_radius=10" />
-
-</div>
-
-🏆 ACHIEVEMENTS & EDUCATION
-
-🎓 Education
-
-Bachelor of Technology (B.Tech)
-
-Branch: Internet of Things and Industrial Internet of Things (IIoT)
-
-University: Guru Gobind Singh Indraprastha University (GGSIPU), Delhi
-
-Graduation Year: 2028
-
-Current CGPA: 8.31
-
-🥇 Achievements
-
-Smart India Hackathon (SIH) 2026 — Successfully Cleared Round 2.
-
-🎯 CURRENT FOCUS
-
-Strengthening Full-Stack Development skills.
-
-Exploring scalable backend architectures and system design.
-
-Learning Generative AI, LLMs, RAG and AI Agent workflows.
-
-Improving Data Structures & Algorithms using C++.
-
-Building practical applications with modern technologies.
-
-🤝 CONNECT WITH ME
-
-<div align="center">
-
-<a href="https://github.com/RishiMaheshwari-25">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-<a href="https://www.linkedin.com/in/rishi-maheshwari-295313322/">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-<br/><br/>
-
-💬 OPEN TO LEARNING, COLLABORATION & OPPORTUNITIES
-
-⭐ Thanks for visiting my profile!
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer"/>
+<img width="100%" src="./assets/footer.svg" alt="Smart India Hackathon 2026, cleared round 2. Open to learning, collaboration and opportunities." />
 
 </div>

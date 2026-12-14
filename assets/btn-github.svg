@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="116" height="38" viewBox="0 0 116 38" role="img" aria-label="GITHUB">
+<style>
+.s{font-family:'Segoe UI', -apple-system, 'DejaVu Sans', Helvetica, Arial, sans-serif} .m{font-family:'JetBrains Mono', 'SFMono-Regular', Consolas, 'DejaVu Sans Mono', Menlo, monospace} .b{font-weight:700}
+.up{animation:up .8s cubic-bezier(.2,.7,.2,1) both}
+@keyframes up{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:translateY(0)}}
+.tw{animation:tw 3s ease-in-out infinite}
+@keyframes tw{0%,100%{opacity:.2}50%{opacity:1}}
+.run{stroke-dasharray:12 88;animation:run 7s linear infinite}
+@keyframes run{to{stroke-dashoffset:-100}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<rect x="1.5" y="1.5" width="113" height="35" rx="10" fill="#261d26" stroke="#4a2f3e" stroke-width="1.5"/><rect x="1.5" y="1.5" width="113" height="35" rx="10" fill="none" stroke="#f49ac1" stroke-width="1.8" stroke-linecap="round" pathLength="100" class="run" style="animation-delay:-0.0s"/><text x="20" y="25" font-size="15" fill="#f49ac1" class="s tw" >✦</text><text x="40" y="24.5" font-size="13.5" fill="#f49ac1" class="s b" letter-spacing=".5">GITHUB</text>
+</svg>
