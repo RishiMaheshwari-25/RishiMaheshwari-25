@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/profile-readme.png" width="100%" alt="Rishi Maheshwari — charcoal and rose developer profile featuring introduction, skills, projects, GitHub activity and achievements" />
+<img src="./profile-readme%20(1).png" width="100%" alt="Rishi Maheshwari profile" />width="100%" alt="Rishi Maheshwari — charcoal and rose developer profile featuring introduction, skills, projects, GitHub activity and achievements" />
 </div>
 
 <details>
