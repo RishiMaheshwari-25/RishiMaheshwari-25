@@ -1,0 +1,83 @@
+{
+  "username": "RishiMaheshwari-25",
+  "name": "RISHI",
+  "fullName": "Rishi Maheshwari",
+  "role": "Full-stack developer exploring applied AI",
+  "location": "Delhi, India",
+
+  "photo": {
+    "file": "profile/rishi (1).png",
+    "crop": { "x": 315, "y": 100, "size": 600 },
+    "outline": [
+      [338, 345], [345, 270], [385, 205], [440, 150], [510, 115], [580, 105], [650, 122], [720, 140],
+      [780, 175], [830, 225], [862, 290], [860, 345], [835, 385], [800, 395], [828, 420], [826, 465],
+      [808, 515], [778, 535], [772, 600], [782, 635], [830, 685], [900, 730], [1010, 790], [230, 790],
+      [340, 750], [450, 720], [515, 690], [500, 640], [450, 580], [432, 520], [420, 470], [395, 440],
+      [385, 405], [350, 385]
+    ]
+  },
+
+  "about": [
+    { "message": "building Lumora, a prompt-to-website sandbox", "date": "today" },
+    { "message": "learning LangGraph and AI agents", "date": "this week" },
+    { "message": "shipped VENDRA, a multi-vendor MERN store", "date": "Nov 2026" },
+    { "message": "started B.Tech IIoT at GGSIPU Delhi", "date": "2024" }
+  ],
+
+  "stack": [
+    { "name": "JavaScript", "icon": "javascript" },
+    { "name": "C++", "icon": "cplusplus" },
+    { "name": "React", "icon": "react" },
+    { "name": "Redux", "icon": "redux" },
+    { "name": "Tailwind", "icon": "tailwindcss" },
+    { "name": "Node.js", "icon": "nodedotjs" },
+    { "name": "Express", "icon": "express" },
+    { "name": "MongoDB", "icon": "mongodb" },
+    { "name": "Redis", "icon": "redis" },
+    { "name": "Socket.IO", "icon": "socketdotio" },
+    { "name": "LangChain", "icon": "langchain" },
+    { "name": "Docker", "icon": "docker" },
+    { "name": "Kubernetes", "icon": "kubernetes" },
+    { "name": "Git", "icon": "git" },
+    { "name": "Postman", "icon": "postman" },
+    { "name": "Vercel", "icon": "vercel" }
+  ],
+
+  "projects": [
+    {
+      "name": "LUMORA",
+      "link": "https://github.com/RishiMaheshwari-25/LUMORA",
+      "description": "Prompt-to-website builder with agents running in isolated Kubernetes sandboxes.",
+      "language": "JavaScript",
+      "tags": ["React", "LangChain", "K8s"]
+    },
+    {
+      "name": "VENDRA",
+      "link": "https://github.com/RishiMaheshwari-25/VENDRA",
+      "description": "Multi-vendor MERN store with buyer and seller flows, carts and payments.",
+      "language": "JavaScript",
+      "tags": ["MongoDB", "Express", "Redis"]
+    },
+    {
+      "name": "NEXORA",
+      "link": "https://github.com/RishiMaheshwari-25/NEXORA",
+      "description": "AI conversational search with PDF retrieval and vector search.",
+      "language": "JavaScript",
+      "tags": ["LLMs", "RAG", "Pinecone"]
+    },
+    {
+      "name": "mac-os-portfolio",
+      "link": "https://github.com/RishiMaheshwari-25/mac-os-portfolio",
+      "description": "My portfolio, styled as a macOS desktop.",
+      "language": "JavaScript",
+      "tags": ["Portfolio", "UI"]
+    }
+  ],
+
+  "links": [
+    { "label": "GitHub", "url": "https://github.com/RishiMaheshwari-25" },
+    { "label": "LinkedIn", "url": "https://www.linkedin.com/in/rishi-maheshwari-295313322/" },
+    { "label": "Instagram", "url": "" },
+    { "label": "Email", "url": "" }
+  ]
+}
