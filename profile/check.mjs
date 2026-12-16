@@ -22,7 +22,7 @@ for (const file of files) {
 }
 const readme = await readFile(new URL('../README.md', import.meta.url), 'utf8');
 for (const [, path] of readme.matchAll(/(?:src|srcset)="([^"]+)"/g)) {
-  if (!files.includes(path.split('/').pop())) {
+  if (!files.includes(path.split('?')[0].split('/').pop())) {
     failed++;
     console.log(`FAIL README points to a missing file: ${path}`);
   }

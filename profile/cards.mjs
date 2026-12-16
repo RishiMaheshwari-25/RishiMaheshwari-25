@@ -196,7 +196,7 @@ export function streak(t, data) {
   const range = (s) => (s.length ? `${short(days[s.from].date)} - ${short(days[s.to].date)}` : 'no days yet');
   const c = new Card(t, 1280, 330, {
     cycle: 14,
-    label: `${data.totalContributions} contributions in the past year. Current streak ${current.length} days. Longest streak ${longest.length} days.${data.sample ? ' Sample data.' : ''}`,
+    label: `${data.totalContributions} contributions in the past year. Current streak: ${current.length} ${current.length === 1 ? 'day' : 'days'}. Longest streak: ${longest.length} ${longest.length === 1 ? 'day' : 'days'}.${data.sample ? ' Sample data.' : ''}`,
   });
   c.add(c.text(28, 46, 'Contributions, past year', { size: 24, weight: 700 }));
   if (data.sample) c.add(c.sampleLabel(892, 46));

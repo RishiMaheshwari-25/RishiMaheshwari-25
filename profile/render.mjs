@@ -1,6 +1,7 @@
 // Draws every card in light and dark into profile/cards/ and writes README.md.
 import { readFile, writeFile, mkdir, readdir, rm } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
+import { createHash } from 'node:crypto';
 import * as draw from './cards.mjs';
 import { THEMES, esc } from './lib.mjs';
 import { faceGrid } from './photo.mjs';
@@ -38,17 +39,22 @@ await mkdir('profile/cards', { recursive: true });
 for (const file of await readdir('profile/cards')) if (file.endsWith('.svg')) await rm(`profile/cards/${file}`);
 
 const alt = {};
+const file = {}; // README path of each card, tagged with its contents
 for (const [name, make] of Object.entries(cards)) {
   for (const theme of Object.values(THEMES)) {
     const card = make(theme);
     alt[name] = card.label;
-    await writeFile(`profile/cards/${name}-${theme.mode}.svg`, await card.toString());
+    const path = `profile/cards/${name}-${theme.mode}.svg`;
+    const svg = await card.toString();
+    await writeFile(path, svg);
+    // A changed card gets a new address, so GitHub's image cache can't serve the old one.
+    file[`${name}-${theme.mode}`] = `${path}?v=${createHash('sha1').update(svg).digest('hex').slice(0, 8)}`;
   }
 }
 
 const picture = (name, width) =>
-  `<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/${name}-dark.svg">` +
-  `<img src="profile/cards/${name}-light.svg" width="${width}" alt="${esc(alt[name])}"></picture>`;
+  `<picture><source media="(prefers-color-scheme: dark)" srcset="${file[`${name}-dark`]}">` +
+  `<img src="${file[`${name}-light`]}" width="${width}" alt="${esc(alt[name])}"></picture>`;
 const linked = (name, width, url) => `<a href="${esc(url)}">${picture(name, width)}</a>`;
 const row = (items) => `<p align="center">\n${items.join('\n')}\n</p>`;
 const pairs = (items) => Array.from({ length: Math.ceil(items.length / 2) }, (_, i) => row(items.slice(i * 2, i * 2 + 2)));
